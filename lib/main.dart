@@ -27,7 +27,7 @@ class PiCamApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'PiCam Viewer',
+      title: 'Dumper Vision',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,

@@ -343,7 +343,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text(
-                      'PiCam Viewer',
+                      'Dumper Vision',
                       style: TextStyle(
                         color: Colors.white,
                         fontSize: 18,

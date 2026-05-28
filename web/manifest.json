@@ -1,6 +1,6 @@
 {
-    "name": "thermal_video_downloader_truck",
-    "short_name": "thermal_video_downloader_truck",
+    "name": "DumperVision",
+    "short_name": "DumperVision",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
